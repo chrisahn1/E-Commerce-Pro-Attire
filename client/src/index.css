@@ -77,6 +77,10 @@ button:focus-visible {
   background-color: teal;
 }
 
+.navbar {
+  background-color: goldenrod;
+}
+
 .navbar-links {
   list-style: none;
   margin: 0;

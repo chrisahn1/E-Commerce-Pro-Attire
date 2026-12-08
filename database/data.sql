@@ -1,6 +1,8 @@
 -- Use SQL insert statements to add any
 -- starting/dummy data to your database tables
 
+-- to see database: pgweb --db=ecomm_db
+
 -- --------------------------USER ACCOUNT------------------------------
 -- ADDING A USER IN TABLE
 -- INSERT INTO "users" ("username", "email", "hashpassword") VALUES ('hash', 'hash@gmail.com', 'hasher');
